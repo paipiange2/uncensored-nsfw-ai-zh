@@ -1,15 +1,15 @@
 # 无审查 NSFW AI 工具导航（八语完整开源版）
 
 [![LINUX DO](https://img.shields.io/badge/LINUX_DO-社区认可-111111?style=flat-square)](https://linux.do/)
-[![GitHub Pages](https://img.shields.io/badge/Live_Demo-GitHub_Pages-2ea44f?style=flat-square)](https://paipiange.github.io/uncensored-nsfw-ai-zh/)
+[![GitHub Pages](https://img.shields.io/badge/Live_Demo-GitHub_Pages-2ea44f?style=flat-square)](https://paipiange2.github.io/uncensored-nsfw-ai-zh/)
 [![Languages](https://img.shields.io/badge/Languages-8_Languages_%2B_RTL-0969da?style=flat-square)](#多语言直达)
 [![Tools](https://img.shields.io/badge/Tools-64_Tools_%2F_8_Guides-6f42c1?style=flat-square)](#8-款精选开源模型显存速查)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black?style=flat-square)](./LICENSE)
 
 > **18+ 提示与底线说明**：本项目面向成年开发者与 AI 创作者，收录 **64 款**无审查 AI 图像、视频与大语言模型工具，以及 **8 款**主流开源模型的本地部署参数与示例教程。**不收录**任何涉及未成年人、未经同意的真实人物换脸/深度伪造（Deepfake）、脱衣（Undress / Nudify）应用及盗版内容。
 
-- **在线体验（GitHub Pages）**：https://paipiange.github.io/uncensored-nsfw-ai-zh/
-- **开源仓库**：https://github.com/paipiange/uncensored-nsfw-ai-zh（**全部代码、语言包与静态资源 100% 完整开源，无任何未开源后端或付费限制**）
+- **在线体验（GitHub Pages）**：https://paipiange2.github.io/uncensored-nsfw-ai-zh/
+- **开源仓库**：https://github.com/paipiange2/uncensored-nsfw-ai-zh（**全部代码、语言包与静态资源 100% 完整开源，无任何未开源后端或付费限制**）
 - **特别致谢社区**：感谢 **[LINUX DO](https://linux.do/)** 社区与各位佬友的支持与反馈，本项目遵循社区开源精神完整开放，欢迎 Fork、魔改与二开。
 - **英文原站致谢**：原始内容清单与原始视觉设计来自 [@alannnfx](https://x.com/alannnfx) 的 [uncensored-nsfw-ai.pages.dev](https://uncensored-nsfw-ai.pages.dev/)，本项目在其基础上完成了离线镜像化与八语工程改造。
 
@@ -39,7 +39,7 @@
 
 | 中文（默认） | English | Español | 日本語 | 한국어 | Français | Tiếng Việt | العربية (RTL) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [打开](https://paipiange.github.io/uncensored-nsfw-ai-zh/?lang=zh) | [Open](https://paipiange.github.io/uncensored-nsfw-ai-zh/?lang=en) | [Abrir](https://paipiange.github.io/uncensored-nsfw-ai-zh/?lang=es) | [開く](https://paipiange.github.io/uncensored-nsfw-ai-zh/?lang=ja) | [열기](https://paipiange.github.io/uncensored-nsfw-ai-zh/?lang=ko) | [Ouvrir](https://paipiange.github.io/uncensored-nsfw-ai-zh/?lang=fr) | [Mở](https://paipiange.github.io/uncensored-nsfw-ai-zh/?lang=vi) | [فتح](https://paipiange.github.io/uncensored-nsfw-ai-zh/?lang=ar) |
+| [打开](https://paipiange2.github.io/uncensored-nsfw-ai-zh/?lang=zh) | [Open](https://paipiange2.github.io/uncensored-nsfw-ai-zh/?lang=en) | [Abrir](https://paipiange2.github.io/uncensored-nsfw-ai-zh/?lang=es) | [開く](https://paipiange2.github.io/uncensored-nsfw-ai-zh/?lang=ja) | [열기](https://paipiange2.github.io/uncensored-nsfw-ai-zh/?lang=ko) | [Ouvrir](https://paipiange2.github.io/uncensored-nsfw-ai-zh/?lang=fr) | [Mở](https://paipiange2.github.io/uncensored-nsfw-ai-zh/?lang=vi) | [فتح](https://paipiange2.github.io/uncensored-nsfw-ai-zh/?lang=ar) |
 
 ---
 
@@ -88,7 +88,7 @@
 由于首页维纳斯点阵画布（`media/venus-dots.png`）使用 `<canvas>` 读取像素，且多语言包通过 `fetch()` 按需加载，请通过本地 HTTP 服务打开（不要直接双击 `file://`）：
 
 ```bash
-git clone https://github.com/paipiange/uncensored-nsfw-ai-zh.git
+git clone https://github.com/paipiange2/uncensored-nsfw-ai-zh.git
 cd uncensored-nsfw-ai-zh
 python -m http.server 18080
 ```
@@ -96,7 +96,7 @@ python -m http.server 18080
 浏览器访问 `http://127.0.0.1:18080/` 即可。
 
 ### 一键自建（零构建）
-- **GitHub Pages**：Fork 本仓库 → 进入 `Settings` → `Pages` → Source 选 `Deploy from a branch`，分支选 `main`、目录选 `/ (root)` 保存即可上线。
+- **GitHub Pages**：Fork 本仓库 → 进入 `Settings` → `Pages` → Source 选 `GitHub Actions`，然后在 Actions 中运行 `Deploy to GitHub Pages`。
 - **Cloudflare Pages**：直接关联 Fork 后的仓库，构建命令留空、输出目录填 `.` 即可部署。
 
 ---
@@ -121,7 +121,7 @@ python -m http.server 18080
 
 ## 作者其他开源项目
 
-- **[paipiange/nvzhuang](https://github.com/paipiange/nvzhuang)** — AI 服装参考图集与虚拟试穿项目（支持多模型 API 与本地 ComfyUI，MIT 开源）
+- **[paipiange2/nvzhuang](https://github.com/paipiange2/nvzhuang)** — AI 服装参考图集与虚拟试穿项目（支持多模型 API 与本地 ComfyUI，MIT 开源）
 
 ## 协议与版权致谢
 
@@ -133,10 +133,10 @@ python -m http.server 18080
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=paipiange%2Funcensored-nsfw-ai-zh&type=date&legend=top-left">
+<a href="https://www.star-history.com/?repos=paipiange2%2Funcensored-nsfw-ai-zh&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=paipiange/uncensored-nsfw-ai-zh&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=paipiange/uncensored-nsfw-ai-zh&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=paipiange/uncensored-nsfw-ai-zh&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=paipiange2/uncensored-nsfw-ai-zh&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=paipiange2/uncensored-nsfw-ai-zh&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=paipiange2/uncensored-nsfw-ai-zh&type=date&legend=top-left" />
  </picture>
 </a>
